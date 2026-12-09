@@ -69,7 +69,7 @@ dRep dereplicate dir_out/ -g *.fa -comp 50 -con 10 -p 10
 
 The parameters `-comp 50 -con 10` set quality thresholds requiring MAGs to have at least 50% completeness and less than 10% contamination to be included in the final set.
 
-A quality and completedness fiel as generated using checkM2.
+A quality and completeness file as generated using checkM2:
 
 ```bash
 checkm2 database --download --path {output_db} 
